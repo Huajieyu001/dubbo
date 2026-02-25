@@ -16,8 +16,7 @@ public class UserController {
 
     @RequestMapping("/sayHello")
     public String sayHello(){
-        return "GGG";
-//        return userService.sayHello();
+        return userService.sayHello();
     }
 
 }
