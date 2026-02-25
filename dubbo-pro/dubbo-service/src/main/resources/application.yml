@@ -1,0 +1,13 @@
+server:
+  port: 8000
+
+dubbo:
+  application:
+    name: user-service
+  registry:
+    address: zookeeper://192.168.179.133:2181
+  scan:
+    base-packages: com.itheima.service.impl
+  protocol:
+    name: dubbo
+    port: 8001
